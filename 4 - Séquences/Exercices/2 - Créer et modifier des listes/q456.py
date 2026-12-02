@@ -8,4 +8,6 @@ def double_notes(notes):
         notes[i] = notes[i] * 2
     return None
 
+print(notes_interro)
 double_notes(notes_interro)
+print(notes_interro)
